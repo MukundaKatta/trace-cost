@@ -1,0 +1,2 @@
+[console_scripts]
+trace-cost = trace_cost.__main__:main
